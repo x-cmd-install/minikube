@@ -14,12 +14,12 @@ x install minikube
 
 ## Code insight
 
-Total: **298,437** lines of code across **1293** files in the top 5 languages.
+Total: **298,560** lines of code across **1294** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Yaml | 150,655 | 2,231 | 345 | 170 |
-| Go | 108,534 | 20,964 | 17,492 | 819 |
+| Go | 108,657 | 20,987 | 17,504 | 820 |
 | Json | 18,137 | 0 | 0 | 37 |
 | Html | 12,314 | 19 | 2,898 | 162 |
 | Sh | 3,390 | 2,137 | 1,129 | 105 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.39.0` (2026-09-02)
-- **Last commit**: 2026-12-02
+- **Last commit**: 2026-12-03
 - **Assets in release**: 50
 
 ## Popularity
 
-- **Stars**: 32,285 · **Forks**: 5,415 · **Open issues**: 10,752 · **Contributors**: 1,562
+- **Stars**: 32,286 · **Forks**: 5,419 · **Open issues**: 10,753 · **Contributors**: 1,564
 
 ## Totals (cumulative)
 
-- **Releases**: 155 · **Merged PRs**: 9968 · **Open PRs**: 169 · **Closed issues**: 10248 · **Open issues**: 504 · **Commits**: 28794
+- **Releases**: 155 · **Merged PRs**: 9969 · **Open PRs**: 174 · **Closed issues**: 10251 · **Open issues**: 502 · **Commits**: 28796
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 0 | 69 | 36 | 10 | 53 | 190 |
-| last60d | 2026-10-03 | 0 | 148 | 50 | 24 | 61 | 400 |
-| 90d | 2026-09-03 | 0 | 231 | 81 | 53 | 84 | 570 |
-| last180d | 2026-06-05 | 1 | 411 | 124 | 97 | 130 | 1159 |
-| 360d | 2025-12-07 | 3 | 927 | 164 | 268 | 185 | 1828 |
-| last720d | 2024-12-12 | 6 | 1675 | 168 | 774 | 233 | 3327 |
+| 30d | 2026-11-04 | 0 | 69 | 40 | 12 | 51 | 192 |
+| last60d | 2026-10-05 | 0 | 149 | 55 | 26 | 60 | 402 |
+| 90d | 2026-09-05 | 0 | 226 | 83 | 49 | 83 | 572 |
+| last180d | 2026-06-07 | 1 | 410 | 129 | 98 | 128 | 1161 |
+| 360d | 2025-12-09 | 3 | 909 | 168 | 265 | 182 | 1830 |
+| last720d | 2024-12-14 | 6 | 1676 | 173 | 774 | 231 | 3316 |
 
 ## Release assets
 
@@ -120,6 +120,19 @@ Lowest-scoring checks:
 | [minikube_latest_s390x.deb](https://github.com/kubernetes/minikube/releases/download/v1.39.0/minikube_latest_s390x.deb) | 39.7 MiB | `runtime/deb/s390x` |
 | [minikube_v1.39.0_sbom.spdx](https://github.com/kubernetes/minikube/releases/download/v1.39.0/minikube_v1.39.0_sbom.spdx) | 3.1 MiB | `other` |
 
+## Distribution status
+
+Reported by **72** distros on [repology.org](https://repology.org/project/minikube). **12** are ✅ on the latest upstream release, **29** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Arch | `1.38.1` | ⚠️ outdated |
+| Homebrew | `1.39.0` | ✅ latest |
+| Nix unstable | `1.39.0` | ✅ latest |
+| Void | `1.38.1` | ⚠️ outdated |
+| Alpine edge | `1.34.0` | ⚠️ outdated |
+| openSUSE Tumbleweed | `1.39.0` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for minikube lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `minikube` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -129,4 +142,4 @@ Install metadata for minikube lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T22:12:25Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T00:59:14Z._
