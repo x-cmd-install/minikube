@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 32,295 · **Forks**: 5,423 · **Open issues**: 10,766 · **Contributors**: 1,568
+- **Stars**: 32,297 · **Forks**: 5,424 · **Open issues**: 10,768 · **Contributors**: 1,568
 
 ## Totals (cumulative)
 
-- **Releases**: 155 · **Merged PRs**: 9983 · **Open PRs**: 183 · **Closed issues**: 10256 · **Open issues**: 510 · **Commits**: 28830
+- **Releases**: 155 · **Merged PRs**: 9983 · **Open PRs**: 187 · **Closed issues**: 10256 · **Open issues**: 512 · **Commits**: 28830
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 0 | 69 | 44 | 11 | 51 | 177 |
-| last60d | 2026-10-09 | 0 | 161 | 61 | 28 | 68 | 378 |
-| 90d | 2026-09-09 | 0 | 222 | 86 | 49 | 89 | 557 |
-| last180d | 2026-06-11 | 1 | 424 | 137 | 103 | 135 | 1099 |
-| 360d | 2025-12-13 | 3 | 904 | 176 | 258 | 188 | 1813 |
-| last720d | 2024-12-18 | 6 | 1683 | 182 | 770 | 238 | 3342 |
+| 30d | 2026-11-09 | 0 | 69 | 48 | 10 | 48 | 177 |
+| last60d | 2026-10-10 | 0 | 158 | 65 | 28 | 70 | 378 |
+| 90d | 2026-09-10 | 0 | 221 | 89 | 49 | 91 | 557 |
+| last180d | 2026-06-12 | 1 | 422 | 141 | 102 | 137 | 1099 |
+| 360d | 2025-12-14 | 3 | 902 | 180 | 252 | 189 | 1813 |
+| last720d | 2024-12-19 | 6 | 1683 | 186 | 768 | 240 | 3332 |
 
 ## Release assets
 
@@ -120,6 +120,19 @@ Lowest-scoring checks:
 | [minikube_latest_s390x.deb](https://github.com/kubernetes/minikube/releases/download/v1.39.0/minikube_latest_s390x.deb) | 39.7 MiB | `runtime/deb/s390x` |
 | [minikube_v1.39.0_sbom.spdx](https://github.com/kubernetes/minikube/releases/download/v1.39.0/minikube_v1.39.0_sbom.spdx) | 3.1 MiB | `other` |
 
+## Distribution status
+
+Reported by **72** distros on [repology.org](https://repology.org/project/minikube). **12** are ✅ on the latest upstream release, **29** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Arch | `1.38.1` | ⚠️ outdated |
+| Homebrew | `1.39.0` | ✅ latest |
+| Nix unstable | `1.39.0` | ✅ latest |
+| Void | `1.38.1` | ⚠️ outdated |
+| Alpine edge | `1.34.0` | ⚠️ outdated |
+| openSUSE Tumbleweed | `1.39.0` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for minikube lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `minikube` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -129,4 +142,4 @@ Install metadata for minikube lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T10:50:10Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T11:07:15Z._
