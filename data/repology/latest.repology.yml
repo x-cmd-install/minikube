@@ -1,33 +1,30 @@
-- repo: nix_stable_24_05
+- repo: solus
   srcname: minikube
-  visiblename: minikube
-  version: 1.33.1
+  binname: minikube-dbginfo
+  visiblename: minikube-dbginfo
+  version: 1.37.0
   origversion: null
   status: outdated
-  summary: A tool that makes it easy to run Kubernetes locally
+  summary: Debug symbols for minikube
   maintainers:
-    - ebzzry@ebzzry.io
-    - pumpkingod@gmail.com
-    - vincent@sbr.pm
-    - atkinschang+nixpkgs@gmail.com
-    - dr.elhombrechile@gmail.com
+    - mcakaric@gmail.com
   licenses:
     - Apache-2.0
-- repo: nix_stable_24_11
+  categories:
+    - debug
+- repo: t2
   srcname: minikube
   visiblename: minikube
-  version: 1.34.0
+  version: 1.39.0
   origversion: null
-  status: outdated
-  summary: Tool that makes it easy to run Kubernetes locally
+  status: newest
+  summary: Tool to run Kubernetes locally
   maintainers:
-    - ebzzry@ebzzry.io
-    - pumpkingod@gmail.com
-    - vincent@sbr.pm
-    - atkinschang+nixpkgs@gmail.com
-    - dr.elhombrechile@gmail.com
+    - rene@exactco.de
   licenses:
-    - Apache-2.0
+    - APL
+  categories:
+    - extra/development
 - repo: alpine_edge
   subrepo: testing
   srcname: minikube
@@ -52,20 +49,6 @@
   summary: Tool that makes it easy to run Kubernetes locally
   maintainers:
     - magiclouds@gmail.com
-  licenses:
-    - Apache-2.0
-- repo: nix_stable_25_05
-  srcname: minikube
-  visiblename: minikube
-  version: 1.34.0
-  origversion: null
-  status: outdated
-  summary: Tool that makes it easy to run Kubernetes locally
-  maintainers:
-    - ebzzry@ebzzry.io
-    - vincent@sbr.pm
-    - atkinschang+nixpkgs@gmail.com
-    - dr.elhombrechile@gmail.com
   licenses:
     - Apache-2.0
 - repo: alpine_edge
@@ -206,20 +189,6 @@
     - Apache-2.0 BSD BSD-2 CC-BY-4.0 CC-BY-SA-4.0 CC0-1.0 GPL-2 ISC LGPL-3 MIT MPL-2.0 WTFPL-2 ZLIB || ( LGPL-3+ GPL-2 ) || ( Apache-2.0 LGPL-3+ ) || ( Apache-2.0 CC-BY-4.0 )
   categories:
     - sys-cluster
-- repo: nix_stable_25_11
-  srcname: minikube
-  visiblename: minikube
-  version: 1.37.0
-  origversion: null
-  status: outdated
-  summary: Tool that makes it easy to run Kubernetes locally
-  maintainers:
-    - ebzzry@ebzzry.io
-    - vincent@sbr.pm
-    - atkinschang+nixpkgs@gmail.com
-    - dr.elhombrechile@gmail.com
-  licenses:
-    - Apache-2.0
 - repo: gentoo
   srcname: sys-cluster/minikube
   visiblename: sys-cluster/minikube
@@ -308,6 +277,18 @@
     - Apache-2.0 BSD BSD-2 CC-BY-4.0 CC-BY-SA-4.0 CC0-1.0 GPL-2 ISC LGPL-3 MIT MPL-2.0 WTFPL-2 ZLIB || ( LGPL-3+ GPL-2 ) || ( Apache-2.0 LGPL-3+ ) || ( Apache-2.0 CC-BY-4.0 )
   categories:
     - sys-cluster
+- repo: opensuse_leap_15_6
+  subrepo: main/oss
+  srcname: minikube
+  visiblename: minikube
+  version: 1.31.0
+  origversion: 1.31.0-bp156.1.15
+  status: legacy
+  summary: Tool to run Kubernetes locally
+  licenses:
+    - Apache-2.0
+  categories:
+    - System/Management
 - repo: macports
   srcname: sysutils/minikube
   binname: minikube
@@ -353,6 +334,64 @@
   origversion: 1.38.1-2
   status: outdated
   summary: A tool that makes it easy to run Kubernetes locally
+  licenses:
+    - Apache-2.0
+- repo: nix_stable_24_05
+  srcname: minikube
+  visiblename: minikube
+  version: 1.33.1
+  origversion: null
+  status: outdated
+  summary: A tool that makes it easy to run Kubernetes locally
+  maintainers:
+    - ebzzry@ebzzry.io
+    - pumpkingod@gmail.com
+    - vincent@sbr.pm
+    - atkinschang+nixpkgs@gmail.com
+    - dr.elhombrechile@gmail.com
+  licenses:
+    - Apache-2.0
+- repo: nix_stable_24_11
+  srcname: minikube
+  visiblename: minikube
+  version: 1.34.0
+  origversion: null
+  status: outdated
+  summary: Tool that makes it easy to run Kubernetes locally
+  maintainers:
+    - ebzzry@ebzzry.io
+    - pumpkingod@gmail.com
+    - vincent@sbr.pm
+    - atkinschang+nixpkgs@gmail.com
+    - dr.elhombrechile@gmail.com
+  licenses:
+    - Apache-2.0
+- repo: nix_stable_25_05
+  srcname: minikube
+  visiblename: minikube
+  version: 1.34.0
+  origversion: null
+  status: outdated
+  summary: Tool that makes it easy to run Kubernetes locally
+  maintainers:
+    - ebzzry@ebzzry.io
+    - vincent@sbr.pm
+    - atkinschang+nixpkgs@gmail.com
+    - dr.elhombrechile@gmail.com
+  licenses:
+    - Apache-2.0
+- repo: nix_stable_25_11
+  srcname: minikube
+  visiblename: minikube
+  version: 1.37.0
+  origversion: null
+  status: outdated
+  summary: Tool that makes it easy to run Kubernetes locally
+  maintainers:
+    - ebzzry@ebzzry.io
+    - vincent@sbr.pm
+    - atkinschang+nixpkgs@gmail.com
+    - dr.elhombrechile@gmail.com
   licenses:
     - Apache-2.0
 - repo: nix_stable_26_05
@@ -403,18 +442,6 @@
   version: 1.29.0
   origversion: 1.29.0-bp155.1.8
   status: outdated
-  summary: Tool to run Kubernetes locally
-  licenses:
-    - Apache-2.0
-  categories:
-    - System/Management
-- repo: opensuse_leap_15_6
-  subrepo: main/oss
-  srcname: minikube
-  visiblename: minikube
-  version: 1.31.0
-  origversion: 1.31.0-bp156.1.15
-  status: legacy
   summary: Tool to run Kubernetes locally
   licenses:
     - Apache-2.0
@@ -492,7 +519,7 @@
   binname: minikube
   visiblename: net/minikube
   version: 1.38.0
-  origversion: 1.38.0nb13
+  origversion: 1.38.0nb14
   status: outdated
   summary: Local kubernetes cluster
   maintainers:
@@ -532,33 +559,6 @@
     - Apache-2.0
   categories:
     - system.utils
-- repo: solus
-  srcname: minikube
-  binname: minikube-dbginfo
-  visiblename: minikube-dbginfo
-  version: 1.37.0
-  origversion: null
-  status: outdated
-  summary: Debug symbols for minikube
-  maintainers:
-    - mcakaric@gmail.com
-  licenses:
-    - Apache-2.0
-  categories:
-    - debug
-- repo: t2
-  srcname: minikube
-  visiblename: minikube
-  version: 1.39.0
-  origversion: null
-  status: newest
-  summary: Tool to run Kubernetes locally
-  maintainers:
-    - rene@exactco.de
-  licenses:
-    - APL
-  categories:
-    - extra/development
 - repo: termux
   srcname: minikube
   binname: minikube
