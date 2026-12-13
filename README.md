@@ -14,7 +14,7 @@ x install minikube
 
 ## Code insight
 
-Total: **298,603** lines of code across **1294** files in the top 5 languages.
+Total: **298,606** lines of code across **1294** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.39.0` (2026-09-02)
-- **Last commit**: 2026-12-10
+- **Last commit**: 2026-12-13
 - **Assets in release**: 50
 
 ## Popularity
 
-- **Stars**: 32,301 · **Forks**: 5,427 · **Open issues**: 10,778 · **Contributors**: 1,569
+- **Stars**: 32,304 · **Forks**: 5,430 · **Open issues**: 10,782 · **Contributors**: 1,571
 
 ## Totals (cumulative)
 
-- **Releases**: 155 · **Merged PRs**: 9984 · **Open PRs**: 198 · **Closed issues**: 10256 · **Open issues**: 522 · **Commits**: 28833
+- **Releases**: 155 · **Merged PRs**: 9995 · **Open PRs**: 190 · **Closed issues**: 10259 · **Open issues**: 523 · **Commits**: 28857
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 0 | 66 | 56 | 9 | 53 | 180 |
-| last60d | 2026-10-13 | 0 | 142 | 77 | 25 | 80 | 381 |
-| 90d | 2026-09-13 | 0 | 217 | 100 | 48 | 101 | 560 |
-| last180d | 2026-06-15 | 1 | 417 | 153 | 97 | 137 | 1102 |
-| 360d | 2025-12-17 | 3 | 873 | 191 | 239 | 196 | 1816 |
-| last720d | 2024-12-22 | 6 | 1683 | 197 | 758 | 250 | 3331 |
+| 30d | 2026-11-13 | 0 | 74 | 49 | 12 | 53 | 150 |
+| last60d | 2026-10-14 | 0 | 150 | 70 | 27 | 81 | 338 |
+| 90d | 2026-09-14 | 0 | 222 | 93 | 51 | 102 | 515 |
+| last180d | 2026-06-16 | 1 | 427 | 144 | 99 | 138 | 1105 |
+| 360d | 2025-12-18 | 3 | 877 | 183 | 236 | 197 | 1743 |
+| last720d | 2024-12-23 | 6 | 1685 | 189 | 761 | 251 | 3355 |
 
 ## Release assets
 
@@ -129,4 +129,4 @@ Install metadata for minikube lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T14:41:54Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T15:18:34Z._
