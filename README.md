@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 32,310 · **Forks**: 5,438 · **Open issues**: 10,801 · **Contributors**: 1,573
+- **Stars**: 32,311 · **Forks**: 5,439 · **Open issues**: 10,803 · **Contributors**: 1,574
 
 ## Totals (cumulative)
 
-- **Releases**: 155 · **Merged PRs**: 10009 · **Open PRs**: 179 · **Closed issues**: 10276 · **Open issues**: 525 · **Commits**: 28907
+- **Releases**: 155 · **Merged PRs**: 10009 · **Open PRs**: 178 · **Closed issues**: 10281 · **Open issues**: 522 · **Commits**: 28907
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 0 | 70 | 47 | 19 | 54 | 200 |
-| last60d | 2026-10-19 | 0 | 146 | 73 | 33 | 89 | 388 |
-| 90d | 2026-09-19 | 0 | 217 | 91 | 49 | 101 | 565 |
-| last180d | 2026-06-21 | 1 | 437 | 149 | 107 | 145 | 1155 |
-| 360d | 2025-12-23 | 3 | 834 | 174 | 242 | 196 | 1793 |
-| last720d | 2024-12-28 | 6 | 1699 | 178 | 773 | 254 | 3401 |
+| 30d | 2026-11-19 | 0 | 69 | 48 | 19 | 53 | 200 |
+| last60d | 2026-10-20 | 0 | 139 | 74 | 33 | 91 | 388 |
+| 90d | 2026-09-20 | 0 | 215 | 91 | 47 | 101 | 565 |
+| last180d | 2026-06-22 | 1 | 435 | 151 | 107 | 147 | 1155 |
+| 360d | 2025-12-24 | 3 | 831 | 174 | 243 | 193 | 1793 |
+| last720d | 2024-12-29 | 6 | 1699 | 177 | 775 | 252 | 3401 |
 
 ## Release assets
 
@@ -129,4 +129,4 @@ Install metadata for minikube lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T05:04:56Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T04:56:39Z._
