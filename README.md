@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.39.0` (2026-09-02)
-- **Last commit**: 2026-12-17
+- **Last commit**: 2026-12-20
 - **Assets in release**: 50
 
 ## Popularity
 
-- **Stars**: 32,311 · **Forks**: 5,439 · **Open issues**: 10,803 · **Contributors**: 1,574
+- **Stars**: 32,312 · **Forks**: 5,439 · **Open issues**: 10,804 · **Contributors**: 1,574
 
 ## Totals (cumulative)
 
-- **Releases**: 155 · **Merged PRs**: 10009 · **Open PRs**: 178 · **Closed issues**: 10281 · **Open issues**: 522 · **Commits**: 28907
+- **Releases**: 155 · **Merged PRs**: 10018 · **Open PRs**: 177 · **Closed issues**: 10287 · **Open issues**: 517 · **Commits**: 28926
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 0 | 69 | 48 | 19 | 53 | 200 |
-| last60d | 2026-10-20 | 0 | 139 | 74 | 33 | 91 | 388 |
-| 90d | 2026-09-20 | 0 | 215 | 91 | 47 | 101 | 565 |
-| last180d | 2026-06-22 | 1 | 435 | 151 | 107 | 147 | 1155 |
-| 360d | 2025-12-24 | 3 | 831 | 174 | 243 | 193 | 1793 |
-| last720d | 2024-12-29 | 6 | 1699 | 177 | 775 | 252 | 3401 |
+| 30d | 2026-11-20 | 0 | 77 | 46 | 21 | 50 | 166 |
+| last60d | 2026-10-21 | 0 | 147 | 73 | 35 | 90 | 362 |
+| 90d | 2026-09-21 | 0 | 219 | 89 | 47 | 100 | 546 |
+| last180d | 2026-06-23 | 1 | 442 | 149 | 108 | 145 | 1132 |
+| 360d | 2025-12-25 | 3 | 835 | 173 | 248 | 188 | 1789 |
+| last720d | 2024-12-30 | 6 | 1704 | 176 | 777 | 247 | 3420 |
 
 ## Release assets
 
@@ -129,4 +129,4 @@ Install metadata for minikube lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T04:56:39Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T04:48:57Z._
