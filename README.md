@@ -14,12 +14,12 @@ x install minikube
 
 ## Code insight
 
-Total: **298,688** lines of code across **1295** files in the top 5 languages.
+Total: **298,730** lines of code across **1296** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Yaml | 150,655 | 2,231 | 345 | 170 |
-| Go | 108,771 | 21,001 | 17,516 | 820 |
+| Go | 108,813 | 21,019 | 17,523 | 821 |
 | Json | 18,137 | 0 | 0 | 37 |
 | Html | 12,322 | 19 | 2,898 | 163 |
 | Sh | 3,389 | 2,137 | 1,128 | 105 |
@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 32,312 · **Forks**: 5,439 · **Open issues**: 10,804 · **Contributors**: 1,574
+- **Stars**: 32,312 · **Forks**: 5,438 · **Open issues**: 10,807 · **Contributors**: 1,574
 
 ## Totals (cumulative)
 
-- **Releases**: 155 · **Merged PRs**: 10018 · **Open PRs**: 177 · **Closed issues**: 10287 · **Open issues**: 517 · **Commits**: 28926
+- **Releases**: 155 · **Merged PRs**: 10021 · **Open PRs**: 172 · **Closed issues**: 10298 · **Open issues**: 509 · **Commits**: 28951
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 0 | 77 | 46 | 21 | 50 | 166 |
-| last60d | 2026-10-21 | 0 | 147 | 73 | 35 | 90 | 362 |
-| 90d | 2026-09-21 | 0 | 219 | 89 | 47 | 100 | 546 |
-| last180d | 2026-06-23 | 1 | 442 | 149 | 108 | 145 | 1132 |
-| 360d | 2025-12-25 | 3 | 835 | 173 | 248 | 188 | 1789 |
-| last720d | 2024-12-30 | 6 | 1704 | 176 | 777 | 247 | 3420 |
+| 30d | 2026-11-21 | 0 | 73 | 39 | 21 | 50 | 191 |
+| last60d | 2026-10-22 | 0 | 147 | 68 | 35 | 90 | 387 |
+| 90d | 2026-09-22 | 0 | 221 | 81 | 47 | 100 | 571 |
+| last180d | 2026-06-24 | 1 | 442 | 144 | 110 | 145 | 1157 |
+| 360d | 2025-12-26 | 3 | 835 | 168 | 259 | 180 | 1814 |
+| last720d | 2024-12-31 | 6 | 1706 | 171 | 786 | 239 | 3438 |
 
 ## Release assets
 
@@ -129,4 +129,4 @@ Install metadata for minikube lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T04:48:57Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T05:18:56Z._
