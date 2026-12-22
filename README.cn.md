@@ -43,27 +43,27 @@ x install minikube
 ## 发布
 
 - **最新版本**: `v1.39.0` (2026-09-02)
-- **最近提交**: 2026-12-20
+- **最近提交**: 2026-12-21
 - **Release 含资产**: 50 个
 
 ## 流行度
 
-- **Star**: 32,312 · **Fork**: 5,438 · **开放 issue**: 10,807 · **贡献者**: 1,574
+- **Star**: 32,311 · **Fork**: 5,439 · **开放 issue**: 10,809 · **贡献者**: 1,574
 
 ## 累计统计
 
-- **发布数**: 155 · **已合并 PR**: 10021 · **开放 PR**: 172 · **已关闭 issue**: 10298 · **开放 issue**: 509 · **提交数**: 28951
+- **发布数**: 155 · **已合并 PR**: 10023 · **开放 PR**: 172 · **已关闭 issue**: 10299 · **开放 issue**: 510 · **提交数**: 28957
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 0 | 73 | 39 | 21 | 50 | 191 |
-| last60d | 2026-10-22 | 0 | 147 | 68 | 35 | 90 | 387 |
-| 90d | 2026-09-22 | 0 | 221 | 81 | 47 | 100 | 571 |
-| last180d | 2026-06-24 | 1 | 442 | 144 | 110 | 145 | 1157 |
-| 360d | 2025-12-26 | 3 | 835 | 168 | 259 | 180 | 1814 |
-| last720d | 2024-12-31 | 6 | 1706 | 171 | 786 | 239 | 3438 |
+| 30d | 2026-11-22 | 0 | 74 | 39 | 20 | 51 | 197 |
+| last60d | 2026-10-23 | 0 | 148 | 68 | 35 | 92 | 393 |
+| 90d | 2026-09-23 | 0 | 221 | 80 | 47 | 102 | 577 |
+| last180d | 2026-06-25 | 1 | 442 | 144 | 110 | 146 | 1163 |
+| 360d | 2025-12-27 | 3 | 831 | 168 | 255 | 181 | 1820 |
+| last720d | 2025-01-01 | 6 | 1708 | 171 | 786 | 240 | 3443 |
 
 ## Release 资产
 
@@ -120,6 +120,19 @@ x install minikube
 | [minikube_latest_s390x.deb](https://github.com/kubernetes/minikube/releases/download/v1.39.0/minikube_latest_s390x.deb) | 39.7 MiB | `runtime/deb/s390x` |
 | [minikube_v1.39.0_sbom.spdx](https://github.com/kubernetes/minikube/releases/download/v1.39.0/minikube_v1.39.0_sbom.spdx) | 3.1 MiB | `other` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/minikube) 上共有 **72** 个发行版报告此项目。**12** 个 ✅ 已是最新上游版本，**29** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Arch | `1.38.1` | ⚠️ outdated |
+| Homebrew | `1.39.0` | ✅ latest |
+| Nix unstable | `1.39.0` | ✅ latest |
+| Void | `1.38.1` | ⚠️ outdated |
+| Alpine edge | `1.34.0` | ⚠️ outdated |
+| openSUSE Tumbleweed | `1.39.0` | ✅ latest |
+
 ## 改进这些数据
 
 minikube 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `minikube` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -129,4 +142,4 @@ minikube 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install)
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261221.yml` · 2026-12-21T05:18:57Z._
+_数据快照: `data/card/261222.yml` · 2026-12-22T06:34:05Z._
