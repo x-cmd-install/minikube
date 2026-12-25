@@ -14,13 +14,13 @@ x install minikube
 
 ## Code insight
 
-Total: **299,377** lines of code across **1305** files in the top 5 languages.
+Total: **299,227** lines of code across **1304** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Yaml | 150,699 | 2,231 | 345 | 171 |
-| Go | 109,403 | 21,161 | 17,593 | 827 |
-| Json | 18,150 | 0 | 0 | 39 |
+| Yaml | 150,687 | 2,231 | 345 | 171 |
+| Go | 109,294 | 21,142 | 17,582 | 826 |
+| Json | 18,121 | 0 | 0 | 39 |
 | Html | 12,322 | 19 | 2,898 | 163 |
 | Sh | 3,389 | 2,137 | 1,128 | 105 |
 
@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 32,317 · **Forks**: 5,438 · **Open issues**: 10,811 · **Contributors**: 1,574
+- **Stars**: 32,315 · **Forks**: 5,437 · **Open issues**: 10,812 · **Contributors**: 1,576
 
 ## Totals (cumulative)
 
-- **Releases**: 155 · **Merged PRs**: 10027 · **Open PRs**: 171 · **Closed issues**: 10302 · **Open issues**: 509 · **Commits**: 28969
+- **Releases**: 155 · **Merged PRs**: 10030 · **Open PRs**: 169 · **Closed issues**: 10305 · **Open issues**: 507 · **Commits**: 28976
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 0 | 73 | 38 | 22 | 48 | 209 |
-| last60d | 2026-10-25 | 0 | 147 | 66 | 37 | 92 | 405 |
-| 90d | 2026-09-25 | 0 | 224 | 78 | 49 | 97 | 589 |
-| last180d | 2026-06-27 | 1 | 444 | 142 | 109 | 145 | 1175 |
-| 360d | 2025-12-29 | 3 | 829 | 167 | 255 | 178 | 1832 |
-| last720d | 2025-01-03 | 6 | 1711 | 170 | 787 | 239 | 3455 |
+| 30d | 2026-11-25 | 0 | 73 | 36 | 25 | 46 | 216 |
+| last60d | 2026-10-26 | 0 | 148 | 62 | 37 | 89 | 412 |
+| 90d | 2026-09-26 | 0 | 223 | 75 | 52 | 95 | 596 |
+| last180d | 2026-06-28 | 1 | 446 | 140 | 111 | 143 | 1182 |
+| 360d | 2025-12-30 | 3 | 831 | 165 | 258 | 176 | 1839 |
+| last720d | 2025-01-04 | 6 | 1714 | 168 | 790 | 237 | 3462 |
 
 ## Release assets
 
@@ -129,4 +129,4 @@ Install metadata for minikube lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T05:54:31Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T05:45:49Z._
